@@ -1,0 +1,16 @@
+F:\proiecte visual studio\CursSapt3Grafica\CursSapt3Grafica\bin\Debug\net8.0-windows\CursSapt3Grafica.exe
+F:\proiecte visual studio\CursSapt3Grafica\CursSapt3Grafica\bin\Debug\net8.0-windows\CursSapt3Grafica.deps.json
+F:\proiecte visual studio\CursSapt3Grafica\CursSapt3Grafica\bin\Debug\net8.0-windows\CursSapt3Grafica.runtimeconfig.json
+F:\proiecte visual studio\CursSapt3Grafica\CursSapt3Grafica\bin\Debug\net8.0-windows\CursSapt3Grafica.dll
+F:\proiecte visual studio\CursSapt3Grafica\CursSapt3Grafica\bin\Debug\net8.0-windows\CursSapt3Grafica.pdb
+F:\proiecte visual studio\CursSapt3Grafica\CursSapt3Grafica\obj\Debug\net8.0-windows\CursSapt3Grafica.Form1.resources
+F:\proiecte visual studio\CursSapt3Grafica\CursSapt3Grafica\obj\Debug\net8.0-windows\CursSapt3Grafica.csproj.GenerateResource.cache
+F:\proiecte visual studio\CursSapt3Grafica\CursSapt3Grafica\obj\Debug\net8.0-windows\CursSapt3Grafica.GeneratedMSBuildEditorConfig.editorconfig
+F:\proiecte visual studio\CursSapt3Grafica\CursSapt3Grafica\obj\Debug\net8.0-windows\CursSapt3Grafica.AssemblyInfoInputs.cache
+F:\proiecte visual studio\CursSapt3Grafica\CursSapt3Grafica\obj\Debug\net8.0-windows\CursSapt3Grafica.AssemblyInfo.cs
+F:\proiecte visual studio\CursSapt3Grafica\CursSapt3Grafica\obj\Debug\net8.0-windows\CursSapt3Grafica.csproj.CoreCompileInputs.cache
+F:\proiecte visual studio\CursSapt3Grafica\CursSapt3Grafica\obj\Debug\net8.0-windows\CursSapt3Grafica.dll
+F:\proiecte visual studio\CursSapt3Grafica\CursSapt3Grafica\obj\Debug\net8.0-windows\refint\CursSapt3Grafica.dll
+F:\proiecte visual studio\CursSapt3Grafica\CursSapt3Grafica\obj\Debug\net8.0-windows\CursSapt3Grafica.pdb
+F:\proiecte visual studio\CursSapt3Grafica\CursSapt3Grafica\obj\Debug\net8.0-windows\CursSapt3Grafica.genruntimeconfig.cache
+F:\proiecte visual studio\CursSapt3Grafica\CursSapt3Grafica\obj\Debug\net8.0-windows\ref\CursSapt3Grafica.dll
